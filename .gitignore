@@ -1,0 +1,31 @@
+# Environment
+.env
+
+# Binaries
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+*.out
+dist/
+
+# Go test cache
+*.test
+*.prof
+
+# Dependency dirs (if using vendor)
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
